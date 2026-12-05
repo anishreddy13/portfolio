@@ -24,7 +24,6 @@ export default function Footer() {
       { label: "GitHub",   href: "https://github.com/anishreddy13"   },
       { label: "LinkedIn", href: "https://www.linkedin.com/in/anishreddy5676"  },
       { label: "Twitter",  href: "https://x.com/anishreddy1373"   },
-      { label: "Dribbble", href: "https://dribbble.com"  },
     ],
     [t('legal')]: [
       { label: t('privacy'), href: "/privacy" },
