@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { headers } from "next/headers";
 import "../globals.css";
 import PlatformShell from "@/components/PlatformShell";
 import { ThemeProvider } from "@/context/ThemeContext";
@@ -56,13 +57,14 @@ export default async function RootLayout({
 }) {
   const { locale } = await params;
   const messages = await getMessages();
+  const nonce = (await headers()).get("x-nonce") ?? undefined;
 
   return (
     <html lang={locale} suppressHydrationWarning>
       <head>
         <meta name="theme-color" content="#0A0A0A" />
         <meta name="color-scheme" content="dark" />
-        <script dangerouslySetInnerHTML={{ __html: `
+        <script nonce={nonce} dangerouslySetInnerHTML={{ __html: `
           (function() {
             try {
               var theme = localStorage.getItem('anish-theme');

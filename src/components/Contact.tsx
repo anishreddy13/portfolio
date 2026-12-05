@@ -25,7 +25,6 @@ const socials = [
   { label: "GitHub",   href: "https://github.com/anishreddy13",  icon: "GH" },
   { label: "LinkedIn", href: "https://www.linkedin.com/in/anishreddy5676", icon: "LI" },
   { label: "Twitter",  href: "https://x.com/anishreddy1373",  icon: "TW" },
-  { label: "Dribbble", href: "https://dribbble.com", icon: "DR" },
 ];
 
 function AnimatedInput({
