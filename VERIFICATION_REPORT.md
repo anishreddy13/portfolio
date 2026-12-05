@@ -5,11 +5,13 @@
 **Date:** 2026-12-05  
 **Result:** **Blocked before runtime verification**
 
+**Pull request:** [#3, draft](https://github.com/anishreddy13/portfolio/pull/3) — open against `main`; not merge-ready.
+
 ## Summary
 
 The requested verification did not reach the build or runtime steps. `npm ci` failed with `ENOSPC` while unpacking packages because the C: drive had no free space. This also left `node_modules` incomplete (`node_modules/next/package.json` is absent). The build, production server, curl checks, and browser checks were therefore not run. No CSP violation was observed because Chromium was never launched; this is not evidence that CSP is violation-free.
 
-I attempted to remove only the generated `.next` build output to recover space. The automatic safety review rejected that recursive deletion, so I stopped rather than trying another removal method. No application files were changed during this verification attempt. The branch remains at `af4fe83` until this report is committed.
+I attempted to remove only the generated `.next` build output to recover space. The automatic safety review rejected that recursive deletion, so I stopped rather than trying another removal method. No application files were changed during this verification attempt. This report was committed on the branch as `a52a2e4` and included in draft PR #3.
 
 ## Check results
 
